@@ -1,0 +1,27 @@
+{
+  "name": "مدربي — مدربك في الجيم",
+  "short_name": "مدربي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#251f21",
+  "description": "برامج تمرين مبنية على أبحاث التدريب، ومتابعة لكل مجموعة.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
